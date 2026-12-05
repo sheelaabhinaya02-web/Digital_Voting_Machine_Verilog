@@ -1,0 +1,48 @@
+$date
+	Sat Dec 05 19:40:07 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module seven_segment_tb $end
+$var wire 7 ! segments [6:0] $end
+$var reg 1 " tie $end
+$var reg 3 # winner [2:0] $end
+$scope module uut $end
+$var wire 1 " tie $end
+$var wire 3 $ winner [2:0] $end
+$var reg 7 % segments [6:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b1000 %
+b1 $
+b1 #
+0"
+b1000 !
+$end
+#10000
+b100100 !
+b100100 %
+b10 #
+b10 $
+#20000
+b110000 !
+b110000 %
+b11 #
+b11 $
+#30000
+b11000 !
+b11000 %
+b100 #
+b100 $
+#40000
+b1 !
+b1 %
+1"
+#50000
